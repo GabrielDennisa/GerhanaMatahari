@@ -1,0 +1,349 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gerhana Matahari</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero__overlay"></div>
+        <div class="hero__content">
+          <p class="eyebrow">Fenomena Astronomi</p>
+          <h1>Gerhana Matahari</h1>
+          <p class="hero__text">
+            Saksikan keindahan siang hari saat Bulan menutup Matahari. Pelajari
+            pengertian, peran benda langit, dan dampak gerhana matahari.
+          </p>
+          <div class="hero__scene" aria-hidden="true">
+            <div class="sun"></div>
+            <div class="moon"></div>
+            <div class="corona"></div>
+          </div>
+        </div>
+      </header>
+
+      <main class="container">
+        <section class="card intro-card">
+          <h2>Apa itu Gerhana Matahari?</h2>
+          <p>
+            Gerhana matahari terjadi ketika Bulan melintas di antara Matahari
+            dan Bumi, sehingga cahaya Matahari terhalang dan bayangan Bulan
+            jatuh ke permukaan Bumi. Fenomena ini hanya terjadi saat fase Bulan
+            baru dan ketika bidang orbit Bulan sejajar dengan bidang ekliptika
+            Bumi.
+          </p>
+        </section>
+
+        <section class="card eclipse-views-card">
+          <div class="section-header">
+            <span>Visualisasi Tipe Gerhana</span>
+            <h2>Jenis-jenis Dari Gerhana Matahari</h2>
+          </div>
+          <div class="eclipse-gallery">
+            <div class="eclipse-view">
+              <h3>Gerhana Total</h3>
+              <div class="eclipse-viz total-eclipse" aria-hidden="true">
+                <div class="viz-sun"></div>
+                <div class="viz-moon total-moon"></div>
+                <div class="viz-corona"></div>
+              </div>
+              <p>
+                Bulan sepenuhnya menutup Matahari, menampilkan corona yang
+                indah.
+              </p>
+            </div>
+            <div class="eclipse-view">
+              <h3>Gerhana Cincin (Annular)</h3>
+              <div class="eclipse-viz ring-eclipse" aria-hidden="true">
+                <div class="viz-sun"></div>
+                <div class="viz-moon ring-moon"></div>
+                <div class="ring-effect"></div>
+              </div>
+              <p>
+                Bulan lebih kecil dari Matahari, meninggalkan cincin cahaya.
+              </p>
+            </div>
+            <div class="eclipse-view">
+              <h3>Gerhana Sebagian</h3>
+              <div class="eclipse-viz partial-eclipse" aria-hidden="true">
+                <div class="viz-sun"></div>
+                <div class="viz-moon partial-moon"></div>
+              </div>
+              <p>Bulan hanya menutup sebagian dari cakram Matahari.</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="grid overview-card">
+          <article class="mini-card">
+            <h3>Penyebab</h3>
+            <p>
+              Gerhana matahari terjadi ketika Bulan berada di fase baru dan
+              sejajar dengan Matahari dan Bumi. Jarak rata-rata Bulan dari Bumi
+              membuat ukurannya tampak sama dengan Matahari dari perspektif
+              kita, sehingga Bulan dapat menutup Matahari sepenuhnya. Posisi
+              orbit Bulan yang miring sedikit terhadap orbit Bumi menyebabkan
+              gerhana tidak terjadi setiap bulan baru.
+            </p>
+          </article>
+          <article class="mini-card">
+            <h3>Gerhana Matahari Spesial</h3>
+            <p>
+              Gerhana matahari sangat langka karena hanya terlihat di jalur
+              sempit di Bumi, biasanya hanya beberapa kilometer lebar. Ini
+              memungkinkan pengamatan fenomena langit yang luar biasa seperti
+              corona Matahari dan perubahan cahaya siang menjadi malam. Gerhana
+              telah memicu penemuan ilmiah besar, seperti konfirmasi teori
+              relativitas Einstein, dan memiliki makna budaya serta spiritual di
+              berbagai masyarakat sepanjang sejarah.
+            </p>
+          <article class="mini-card">
+            <h3>Keajaiban & Fenomena Alam Saat Gerhana</h3>
+            <p>
+              Saat gerhana total, langit menjadi gelap seperti malam, bintang
+              terlihat, suhu turun drastis, dan corona Matahari muncul sebagai
+              cincin cahaya yang indah. Hewan mungkin bereaksi dengan
+              bingung, dan tanaman dapat menutup bunga mereka. Fenomena ini
+              menciptakan momen magis di mana alam terlihat berhenti sejenak.
+            </p>
+          </article>
+        </section>
+
+        <section class="card planets-card">
+          <div class="section-header">
+            <span>Elemen Utama</span>
+            <h2>Peran Matahari, Bulan, dan Bumi</h2>
+          </div>
+          <div class="planet-list">
+            <article class="planet-item">
+              <svg
+                class="planet-image sun-rotate"
+                viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <radialGradient id="sunGradient" cx="50%" cy="50%" r="50%">
+                    <stop
+                      offset="0%"
+                      style="stop-color: #ffd700; stop-opacity: 1"
+                    />
+                    <stop
+                      offset="70%"
+                      style="stop-color: #ffa500; stop-opacity: 1"
+                    />
+                    <stop
+                      offset="100%"
+                      style="stop-color: #ff4500; stop-opacity: 1"
+                    />
+                  </radialGradient>
+                </defs>
+                <circle
+                  cx="50"
+                  cy="50"
+                  r="40"
+                  fill="url(#sunGradient)"
+                  stroke="#FFA500"
+                  stroke-width="2"
+                />
+                <g stroke="#FFA500" stroke-width="3">
+                  <line x1="50" y1="10" x2="50" y2="20" />
+                  <line x1="50" y1="80" x2="50" y2="90" />
+                  <line x1="10" y1="50" x2="20" y2="50" />
+                  <line x1="80" y1="50" x2="90" y2="50" />
+                  <line x1="20" y1="20" x2="30" y2="30" />
+                  <line x1="70" y1="70" x2="80" y2="80" />
+                  <line x1="20" y1="80" x2="30" y2="70" />
+                  <line x1="70" y1="30" x2="80" y2="20" />
+                </g>
+              </svg>
+              <h3>Matahari</h3>
+              <p>
+                Matahari adalah sumber cahaya dan energi. Dalam gerhana, cahaya
+                Matahari tertutup sementara, memungkinkan corona Matahari
+                terlihat.
+              </p>
+            </article>
+            <article class="planet-item">
+              <svg
+                class="planet-image moon-rotate"
+                viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <radialGradient id="moonGradient" cx="30%" cy="30%" r="70%">
+                    <stop
+                      offset="0%"
+                      style="stop-color: #f5f5f5; stop-opacity: 1"
+                    />
+                    <stop
+                      offset="100%"
+                      style="stop-color: #c0c0c0; stop-opacity: 1"
+                    />
+                  </radialGradient>
+                </defs>
+                <circle
+                  cx="50"
+                  cy="50"
+                  r="40"
+                  fill="url(#moonGradient)"
+                  stroke="#A0A0A0"
+                  stroke-width="2"
+                />
+                <ellipse
+                  cx="35"
+                  cy="35"
+                  rx="15"
+                  ry="15"
+                  fill="#E0E0E0"
+                  opacity="0.8"
+                />
+                <ellipse
+                  cx="60"
+                  cy="45"
+                  rx="10"
+                  ry="10"
+                  fill="#D0D0D0"
+                  opacity="0.6"
+                />
+              </svg>
+              <h3>Bulan</h3>
+              <p>
+                Bulan berfungsi sebagai penutup. Ketika berada di fase baru dan
+                sejajar dengan Matahari dan Bumi, Bulan menciptakan bayangan
+                inti yang memicu gerhana total.
+              </p>
+            </article>
+            <article class="planet-item">
+              <svg
+                class="planet-image earth-rotate"
+                viewBox="0 0 100 100"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <defs>
+                  <radialGradient id="earthGradient" cx="50%" cy="50%" r="50%">
+                    <stop
+                      offset="0%"
+                      style="stop-color: #87ceeb; stop-opacity: 1"
+                    />
+                    <stop
+                      offset="70%"
+                      style="stop-color: #4169e1; stop-opacity: 1"
+                    />
+                    <stop
+                      offset="100%"
+                      style="stop-color: #000080; stop-opacity: 1"
+                    />
+                  </radialGradient>
+                </defs>
+                <circle
+                  cx="50"
+                  cy="50"
+                  r="40"
+                  fill="url(#earthGradient)"
+                  stroke="#228B22"
+                  stroke-width="2"
+                />
+                <path
+                  d="M30 40 Q50 30 70 40 Q80 50 70 60 Q50 70 30 60 Q20 50 30 40 Z"
+                  fill="#228B22"
+                  opacity="0.8"
+                />
+                <ellipse cx="45" cy="45" rx="8" ry="4" fill="#228B22" />
+              </svg>
+              <h3>Bumi</h3>
+              <p>
+                Bumi adalah tempat pengamat. Hanya wilayah tertentu yang berada
+                dalam jalur bayangan Bulan, sehingga pengalaman gerhana berbeda
+                di setiap lokasi.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section class="card impact-card">
+          <div class="section-header">
+            <span>Keajaiban & Fenomena Alam Saat Gerhana</span>
+          </div>
+          <div class="impact-grid">
+            <article class="impact-item">
+              <h3>Langit Menjadi Gelap di Siang Bolong</h3>
+              <p>
+                Gerhana matahari total menciptakan situasi di mana siang hari
+                terasa seperti malam atau senja, sering kali muncul bintang dan
+                planet yang terlihat mata telanjang.
+              </p>
+            </article>
+            <article class="impact-item">
+              <h3>Terlihatnya Korona Matahari</h3>
+              <p>
+                Saat fase total, atmosfer luar Matahari yang disebut korona akan
+                terlihat sangat indah dan berkilau. Ini adalah satu-satunya
+                momen korona dapat diamati langsung tanpa teleskop khusus.
+              </p>
+            </article>
+            <article class="impact-item">
+              <h3>Penurunan Suhu Drastis</h3>
+              <p>
+                Terhalangnya sinar matahari menyebabkan suhu udara turun secara
+                signifikan secara tiba-tiba, menciptakan rasa dingin yang tidak
+                wajar.
+              </p>
+            </article>
+            <article class="impact-item">
+              <h3>Perubahan Perilaku Hewan</h3>
+              <p>
+                Hewan-hewan seringkali bingung, mengira malam telah tiba,
+                sehingga burung berhenti berkicau, hewan nokturnal mulai aktif,
+                dan hewan ternak kembali ke kandang.
+              </p>
+            </article>
+            <article class="impact-item">
+              <h3>Perubahan Pola Angin</h3>
+              <p>
+                Perubahan suhu yang drastis memengaruhi tekanan atmosfer, yang
+                terkadang memicu perubahan arah atau kecepatan angin.
+              </p>
+            </article>
+          </div>
+        </section>
+
+          <section class="card impact-card">
+          <div class="section-header">
+            <span>Pengaruh dan Dampak Gerhana Matahari</span>
+            </span>
+          </div>
+          <div class="impact-grid">
+            <article class="impact-item">
+              <h3>Dampak Kesehatan Mata</h3>
+              <p>
+                 Melihat gerhana matahari langsung—kecuali pada fase total—dapat merusak retina mata secara permanen (retinopati surya). Diperlukan kacamata khusus untuk melihatnya.
+              </p>
+            </article>
+            <article class="impact-item">
+              <h3>Dampak Psikologis dan Spiritual</h3>
+              <p>
+             Bagi banyak budaya dan agama, gerhana adalah momen refleksi diri, pengingat kebesaran pencipta, serta momen untuk meningkatkan ketauhidan dan doa.
+              </p>
+            </article>
+            <article class="impact-item">
+              <h3>Dampak pada Energi</h3>
+              <p>
+               Pengurangan intensitas sinar matahari dapat memengaruhi produksi tenaga surya.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <p>
+            &copy; 2024 Gerhana Matahari. Semua hak dilindungi. Dibuat oleh kelompok 
+        </p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
